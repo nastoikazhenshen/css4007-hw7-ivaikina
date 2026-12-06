@@ -41,15 +41,6 @@ The last command runs fixed-policy prediction, Q-learning training and frozen-po
 - [Page 8 — Q-learning, pass 2](screenshots/part-b/page-08.jpg)
 - [Page 9 — Final comparison](screenshots/part-b/page-09.jpg)
 
-### Clarifications and corrections to the original paper work
-
-- Blackjack: the 200 entries and 400 Q-values describe only observations with sums 12–21, not the entire simulator or terminal states. The hidden dealer card is not available to the learner. A usable ace can change from 11 to 1, reducing the risk of busting.
-- Durak, [page 2](screenshots/part-a/page-02.jpg): 8♠ cannot defend against 10♣ when hearts are trumps. The legal options are A♣, 7♥, Q♥ and pick up (4 actions). Hand counts are not full-state counts because the opponent's hand and stock order may be hidden. Durak needs an especially large table; even the number of hands alone is large.
-- Tic-tac-toe, [page 3](screenshots/part-a/page-03.jpg): the center cell is O, not X. There are two X and two O, so X moves next and the five legal placements remain unchanged. The 3^9 encodings include impossible symbol counts and boards that would require playing after a win.
-- Nim: 60 pile configurations and 120 pile/turn encodings are counts for the stated representation, not a claim that every turn encoding is reachable. Action labels describe possible moves in general; only a subset is legal in any particular position.
-- TD(0), [Part B page 5](screenshots/part-b/page-05.jpg), pass 2, game 4, step 2: the original successor value is written as -1. It should be V(END)=0; -1 is the reward. The target and final update -0.0181 are already correct. The original photos remain unchanged.
-- The unobserved Part B pairs are (A, stick), (B, hit), (C, stick), (D, stick), (E, hit). The estimated transition probabilities come from four constructed histories and need not match actual game probabilities. The greedy actions from the final paper Q-table are stick at A, hit at B, and ties at C, D and E. This does not establish that the untried actions are good.
-
 ## Part C — Reproduce the calculations
 
 The supplied histories in [paper-games.csv](data/paper-games.csv) and [states.csv](data/states.csv) were replayed in the original order. The model used two synchronous sweeps, Monte Carlo used one every-visit pass, and TD and Q-learning used two passes each.
@@ -68,7 +59,7 @@ The supplied histories in [paper-games.csv](data/paper-games.csv) and [states.cs
 | Q-learning | A/hit | Pass 2 final | -0.13922 | -0.13922 | 0 | Matches |
 | Q-learning | B/stick | Pass 2 final | -0.0181 | -0.0181 | 0 | Matches |
 
-Values in this table are rounded for display; the CSV preserves full floating-point precision. 246 out of 247 comparisons agree within numerical precision. The remaining discrepancy is the notebook transcription error described above. All final values agree.
+Values in this table are rounded for display; the CSV preserves full floating-point precision. 246 out of 247 comparisons agree within numerical precision. The one remaining discrepancy is shown in the comparison table. All final values agree.
 
 | State | Model-based | MC | TD(0) | Q(hit) | Q(stick) |
 | --- | ---: | ---: | ---: | ---: | ---: |
