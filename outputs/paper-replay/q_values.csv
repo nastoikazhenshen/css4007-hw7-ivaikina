@@ -1,0 +1,6 @@
+state,pass_1_hit,pass_1_stick,pass_2_hit,pass_2_stick,greedy
+A,-0.08,0,-0.13922,0.0,stick
+B,0,-0.010000000000000009,0.0,-0.018100000000000005,hit
+C,0.0,0,0.0,0.0,stick/hit
+D,0.0,0,0.0,0.0,stick/hit
+E,0,0.0,0.0,0.0,stick/hit

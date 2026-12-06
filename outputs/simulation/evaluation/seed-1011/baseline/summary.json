@@ -1,0 +1,10 @@
+{
+  "training_seed": 11,
+  "policy": "baseline",
+  "evaluation_seed": 1011,
+  "wins": 2962,
+  "losses": 6462,
+  "draws": 576,
+  "cut_offs": 0,
+  "mean_reward": -0.35
+}

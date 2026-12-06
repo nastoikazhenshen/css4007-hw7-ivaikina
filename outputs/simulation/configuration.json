@@ -1,0 +1,32 @@
+{
+  "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 17.0.0 (clang-1700.0.13.5)]",
+  "gymnasium": "1.2.3",
+  "numpy": "2.2.6",
+  "matplotlib": "3.10.3",
+  "environment": "Blackjack-v1",
+  "natural": false,
+  "sab": false,
+  "gamma": 1.0,
+  "alpha": 0.1,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "epsilons": [
+    0.2,
+    0.0
+  ],
+  "fixed_games": 10000,
+  "training_games": 50000,
+  "evaluation_games": 10000,
+  "checkpoints": [
+    100,
+    1000,
+    10000
+  ],
+  "training_block": 1000,
+  "player_action_limit": 100,
+  "quick": false,
+  "cutoff_handling": "Fixed-policy prediction excludes entire incomplete games; online Q retains observed updates with nonterminal continuation; outcome statistics exclude cut-offs."
+}

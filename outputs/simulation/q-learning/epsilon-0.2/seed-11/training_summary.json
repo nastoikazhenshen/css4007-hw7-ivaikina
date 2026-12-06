@@ -1,0 +1,10 @@
+{
+  "seed": 11,
+  "epsilon": 0.2,
+  "games": 50000,
+  "wins": 19591,
+  "losses": 26578,
+  "draws": 3831,
+  "cut_offs": 0,
+  "mean_reward": -0.13974
+}

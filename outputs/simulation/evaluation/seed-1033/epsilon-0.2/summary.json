@@ -1,0 +1,10 @@
+{
+  "training_seed": 33,
+  "policy": "epsilon-0.2",
+  "evaluation_seed": 1033,
+  "wins": 4211,
+  "losses": 4945,
+  "draws": 844,
+  "cut_offs": 0,
+  "mean_reward": -0.0734
+}
