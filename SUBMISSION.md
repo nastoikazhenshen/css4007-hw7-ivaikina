@@ -11,13 +11,29 @@ paper replay, training and frozen-policy evaluation.
 
 ## Part A — Count states and actions
 
-Link your paper answers and comparison table for Blackjack, Durak, tic-tac-toe
-and Nim. Show formulas, assumptions, example legal actions and hidden information.
+> Photo upload pending: the original JPEGs must be added at the paths below before the handwritten submission is complete.
+
+- [Page 1 — Blackjack and introduction](screenshots/part-a/page-01.jpg)
+- [Page 2 — Blackjack example and Durak](screenshots/part-a/page-02.jpg)
+- [Page 3 — Durak and Tic-tac-toe](screenshots/part-a/page-03.jpg)
+- [Page 4 — Nim](screenshots/part-a/page-04.jpg)
+- [Page 5 — Comparison table](screenshots/part-a/page-05.jpg)
 
 ## Part B — Paper calculations
 
-Link scans/photos of all four methods. Commit the original paper work before
-implementing learners. Keep originals alongside any corrections.
+> Photo upload pending: the original JPEGs must be added at the paths below before the handwritten submission is complete.
+
+- [Page 1 — Initial data and histories](screenshots/part-b/page-01.jpg)
+- [Page 2 — Model-based learning, sweep 1](screenshots/part-b/page-02.jpg)
+- [Page 3 — Sweep 2 and Monte Carlo](screenshots/part-b/page-03.jpg)
+- [Page 4 — Monte Carlo and TD(0), pass 1](screenshots/part-b/page-04.jpg)
+- [Page 5 — TD(0), pass 2](screenshots/part-b/page-05.jpg)
+- [Page 6 — TD(0) results and Q-learning formula](screenshots/part-b/page-06.jpg)
+- [Page 7 — Q-learning, pass 1](screenshots/part-b/page-07.jpg)
+- [Page 8 — Q-learning, pass 2](screenshots/part-b/page-08.jpg)
+- [Page 9 — Final comparison](screenshots/part-b/page-09.jpg)
+
+Original photos must be committed before implementing learners. Keep originals alongside any corrections.
 
 ## Part C — Reproduce the calculations
 
